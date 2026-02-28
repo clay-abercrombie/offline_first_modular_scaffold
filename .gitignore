@@ -1,0 +1,19 @@
+﻿# secrets / env
+.env
+.env.*
+!.env.example
+
+# local/private data
+data/
+storage/
+backups/
+*.sqlite
+
+# logs
+logs/
+*.log
+
+# OS + editor
+.DS_Store
+.idea/
+.vscode/
